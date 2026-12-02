@@ -18120,15 +18120,15 @@ IVs: 1 Atk
 - Thunderbolt  
 - Substitute
 
-Primarina @ Assault Vest  
-Ability: Liquid Voice    
-Level: 80
-EVs: 252 HP / 4 Atk / 252 SpA  
-Quiet Nature  
-- Aqua Jet  
-- Moonblast  
-- Shadow Ball  
-- Surf
+Marshadow @ Life Orb
+Ability: Technician  
+Level: 80  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Spectral Thief  
+- Close Combat  
+- Shadow Sneak  
+- Pursuit
 
 Walking Wake @ Booster Energy  
 Ability: Protosynthesis  
