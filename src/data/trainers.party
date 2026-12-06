@@ -15996,7 +15996,7 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer / HP Aware
 
 Torkoal @ Heat Rock  
@@ -16009,6 +16009,16 @@ IVs: 0 Atk
 - Eruption  
 - Body Press  
 - Stealth Rock  
+
+Incineroar @ Rocky Helmet  
+Ability: Intimidate  
+Level: 90   
+EVs: 252 HP / 252 Def  
+Adamant Nature  
+- Parting Shot  
+- Flare Blitz  
+- Darkest Lariat  
+- Fake Out  
 
 Cinderace @ Life Orb  
 Ability: Libero  
@@ -16042,15 +16052,6 @@ IVs: 0 Atk
 - Solar Beam  
 - Sludge Wave  
 
-Incineroar @ Rocky Helmet  
-Ability: Intimidate  
-Level: 90   
-EVs: 252 HP / 252 Def  
-Adamant Nature  
-- Parting Shot  
-- Flare Blitz  
-- Darkest Lariat  
-- Fake Out  
 
 Blaziken @ Blazikenite  
 Ability: Speed Boost  
@@ -16470,7 +16471,7 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Smart Trainer / HP Aware / Risky
 
 Gliscor @ Toxic Orb  
@@ -16482,6 +16483,17 @@ Careful Nature
 - Earthquake  
 - Knock Off  
 - U-turn  
+
+Gyarados @ Wacan Berry  
+Ability: Intimidate  
+Level: 90  
+Shiny: Yes  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Waterfall  
+- Crunch  
+- Bounce  
+- Dragon Dance  
 
 Corviknight @ Leftovers  
 Ability: Mirror Armor  
@@ -16504,16 +16516,6 @@ IVs: 0 Atk
 - Air Slash  
 - Destiny Bond  
 
-Gyarados @ Wacan Berry  
-Ability: Intimidate  
-Level: 90  
-Shiny: Yes  
-EVs: 252 Atk / 4 SpD / 252 Spe  
-Adamant Nature  
-- Waterfall  
-- Crunch  
-- Bounce  
-- Dragon Dance  
 
 Zapdos-Galar @ Kee Berry  
 Ability: Defiant  
@@ -16995,7 +16997,7 @@ Adamant Nature
 - Order Up  
 - Liquidation  
 
-Palafin @ Red Card  
+Palafin @ Eject Button  
 Ability: Zero to Hero  
 Level: 90  
 Tera Type: Water  
