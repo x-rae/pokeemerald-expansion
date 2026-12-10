@@ -84,7 +84,7 @@ VictoryRoad_1F_EventScript_EntranceWally::
 VictoryRoad_1F_EventScript_ExitWally::
 	trainerbattle_single TRAINER_WALLY_VR_2, VictoryRoad_1F_Text_WallyIntro, VictoryRoad_1F_Text_WallyDefeat
 	waitfanfare
-	givemon SPECIES_KELDEO, 50, BALL_CHERISH
+	givemon SPECIES_KELDEO, 50, ITEM_NONE, BALL_CHERISH
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, VictoryRoad_1F_EventScript_RematchWally
 	msgbox VictoryRoad_1F_Text_WallyPostBattle, MSGBOX_AUTOCLOSE
