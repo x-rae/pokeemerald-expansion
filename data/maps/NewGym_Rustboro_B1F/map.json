@@ -3,7 +3,7 @@
   "name": "NewGym_Rustboro_B1F",
   "layout": "LAYOUT_NEW_GYM_RUSTBORO_B1F",
   "music": "MUS_GYM",
-  "region_map_section": "MAPSEC_SOOTOPOLIS_CITY",
+  "region_map_section": "MAPSEC_RUSTBORO_CITY",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",
@@ -150,7 +150,7 @@
       "x": 11,
       "y": 22,
       "elevation": 3,
-      "dest_map": "MAP_SOOTOPOLIS_CITY_GYM_1F",
+      "dest_map": "MAP_NEW_GYM_RUSTBORO_1F",
       "dest_warp_id": "2"
     }
   ],
