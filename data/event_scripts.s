@@ -1163,3 +1163,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/dexnav.inc"
 	.include "data/scripts/battle_frontier.inc"
 	.include "data/scripts/apricorn_tree.inc"
+
+	.include "data/maps/NewGym_Rustboro_1F/scripts.inc"
+
+	.include "data/maps/NewGym_Rustboro_B1F/scripts.inc"
