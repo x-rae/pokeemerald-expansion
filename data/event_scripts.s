@@ -1163,3 +1163,21 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/dexnav.inc"
 	.include "data/scripts/battle_frontier.inc"
 	.include "data/scripts/apricorn_tree.inc"
+
+	.include "data/maps/NewGyms_Sootopolis/scripts.inc"
+
+	.include "data/maps/NewGyms_Mossdeep/scripts.inc"
+
+	.include "data/maps/NewGyms_Dewford/scripts.inc"
+
+	.include "data/maps/NewGyms_RustboroCity/scripts.inc"
+
+	.include "data/maps/NewGyms_Petalburg_B1F/scripts.inc"
+
+	.include "data/maps/NewGyms_Lavaridge/scripts.inc"
+
+	.include "data/maps/NewGyms_Petalburg_1F/scripts.inc"
+
+	.include "data/maps/NewGyms_Fortree/scripts.inc"
+
+	.include "data/maps/NewGyms_Mauville/scripts.inc"

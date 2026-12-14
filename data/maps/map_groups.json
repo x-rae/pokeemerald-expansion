@@ -33,7 +33,8 @@
     "gMapGroup_IndoorRoute113",
     "gMapGroup_IndoorRoute123",
     "gMapGroup_IndoorRoute119",
-    "gMapGroup_IndoorRoute124"
+    "gMapGroup_IndoorRoute124",
+    "gMapGroup_NewGyms"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -620,5 +621,16 @@
   ],
   "gMapGroup_IndoorRoute124": [
     "Route124_DivingTreasureHuntersHouse"
+  ],
+  "gMapGroup_NewGyms": [
+    "NewGyms_RustboroCity",
+    "NewGyms_Dewford",
+    "NewGyms_Mauville",
+    "NewGyms_Lavaridge",
+    "NewGyms_Petalburg_1F",
+    "NewGyms_Petalburg_B1F",
+    "NewGyms_Fortree",
+    "NewGyms_Mossdeep",
+    "NewGyms_Sootopolis"
   ]
 }
