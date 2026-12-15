@@ -216,6 +216,7 @@ Route120_EventScript_StevenGiveDeconScope::
 	waitmovement 0
 	msgbox Route120_Text_StevenGiveDevonScope, MSGBOX_DEFAULT
 	giveitem ITEM_DEVON_SCOPE
+    giveitem ITEM_MEGA_RING
 	setflag FLAG_RECEIVED_DEVON_SCOPE
 	msgbox Route120_Text_StevenGoodbye, MSGBOX_DEFAULT
 	closemessage
@@ -398,7 +399,9 @@ Route120_Text_StevenGiveDevonScope:
 	.string "I'd like you to have this\n"
 	.string "DEVON SCOPE.\p"
 	.string "Who knows, there may be other\n"
-	.string "concealed POKéMON.$"
+	.string "concealed POKéMON.\p"
+    .string "Also, take this MEGA BAND, so\n"
+	.string "you can now use MEGA STONES.$"
 
 Route120_Text_StevenGoodbye:
 	.string "STEVEN: {PLAYER}{KUN}.\p"
