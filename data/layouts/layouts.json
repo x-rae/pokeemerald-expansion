@@ -4414,10 +4414,10 @@
     {
       "id": "LAYOUT_NEW_GYMS_RUSTBORO_CITY",
       "name": "NewGyms_RustboroCity_Layout",
-      "width": 11,
-      "height": 20,
-      "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_RustboroGym",
+      "width": 25,
+      "height": 40,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Pacifidlog",
       "border_filepath": "data/layouts/NewGyms_RustboroCity/border.bin",
       "blockdata_filepath": "data/layouts/NewGyms_RustboroCity/map.bin"
     },
